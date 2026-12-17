@@ -19,6 +19,10 @@ body {
     background-color: #F6F6F4;
 }
 
+a {
+    text-decoration: none;
+}
+
 .buttonLogOut {
     height: 50px;
     background: none;

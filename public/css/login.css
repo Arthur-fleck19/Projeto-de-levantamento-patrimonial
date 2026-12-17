@@ -43,6 +43,11 @@ body {
     align-items: center;
 }
 
+.errorMessageForm {
+    font-family: "Open Sans", sans-serif;
+    color: #FF0000;
+}
+
 .formLogin {
     height: 100%;
     width: 100%;

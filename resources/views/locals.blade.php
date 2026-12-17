@@ -15,35 +15,14 @@
         <h1>Sistema de levantamento patrimonial</h1>
     </div>
     <button class="buttonRelatory"><i class="fa-regular fa-file-lines fa-2xl"></i></button>
-    <span class="messageUserConected">Usuário conectado: <b>Lula</b></span>
+    <span class="messageUserConected">Usuário conectado: <b>{{auth()->user()->nome}}</b></span>
     <h2 class="localCardsTitle">Selecione o local que você se encontra atualmente:</h2>
     <section class="localsSection">
-        <!-- Cards testes para ver como fica estilização. -->
-        <article class="localCard">CAMPUS NOVO HAMBURGO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-05 ESPAÇO DE ALIMENTAÇÃO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-02 BIBLIOTECA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-02 LABORATÓRIO DE INFORMÁTICA I(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-04 LABORATÓRIO DE ELETRÔNICA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">CAMPUS NOVO HAMBURGO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-05 ESPAÇO DE ALIMENTAÇÃO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-02 BIBLIOTECA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-02 LABORATÓRIO DE INFORMÁTICA I(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-04 LABORATÓRIO DE ELETRÔNICA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">CAMPUS NOVO HAMBURGO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-05 ESPAÇO DE ALIMENTAÇÃO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-02 BIBLIOTECA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-02 LABORATÓRIO DE INFORMÁTICA I(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-04 LABORATÓRIO DE ELETRÔNICA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">CAMPUS NOVO HAMBURGO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-05 ESPAÇO DE ALIMENTAÇÃO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-02 BIBLIOTECA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-02 LABORATÓRIO DE INFORMÁTICA I(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-04 LABORATÓRIO DE ELETRÔNICA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">CAMPUS NOVO HAMBURGO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-05 ESPAÇO DE ALIMENTAÇÃO(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-02 BIBLIOTECA(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B3-02 LABORATÓRIO DE INFORMÁTICA I(CAMPUS NOVO HAMBURGO)</article>
-        <article class="localCard">B4-04 LABORATÓRIO DE ELETRÔNICA(CAMPUS NOVO HAMBURGO)</article>
+        @foreach($locais as $local)
+            <a href="{{route('locals.show', $local->id_local)}}">
+                <article class="localCard">{{$local->nome_local}}</article>
+            </a>
+        @endforeach
     </section>
 </body>
 </html>

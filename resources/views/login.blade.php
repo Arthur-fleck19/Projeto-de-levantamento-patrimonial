@@ -16,6 +16,13 @@
     <form action="" method="post" class="formLogin" autocomplete="off">
         @csrf
         <h2 class="formLoginTitle">Login de usuário</h2>
+        <span class="errorMessageForm">
+            @if($errors->any())
+                @foreach($errors->all() as $error)
+                    {{$error}}
+                @endforeach
+            @endif
+        </span>
         <div class="inputsLabelUni">
             <div class="inputLabelUni">
                 <label for="inputUserName">Nome:</label>

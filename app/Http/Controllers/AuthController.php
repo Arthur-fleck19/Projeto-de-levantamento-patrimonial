@@ -24,7 +24,7 @@ class AuthController extends Controller
             return redirect()->intended('/');
         }
 
-        return back()->withErrors(['nome' => 'Usuário ou senha inválidos.'])->onlyInput('nome');
+        return back()->withErrors(['nome' => 'Usuário ou senha inválidos!'])->onlyInput('nome');
     }
 
     public function logout(Request $request)
